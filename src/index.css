@@ -1,0 +1,73 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+
+  /* Refined Perfumery Palette — Smoked Obsidian, Warm Alabaster, Burnished Gold & Botanical Forest */
+  --color-obsidian: #14110f;
+  --color-obsidian-soft: #1d1815;
+  --color-obsidian-border: #2f2721;
+
+  --color-alabaster: #f8f5f0;
+  --color-travertine: #f1ece3;
+  --color-stone-line: #e5ddd0;
+
+  --color-ink: #181411;
+  --color-umber: #5e5348;
+
+  --color-champagne: #d4b26a;
+  --color-champagne-light: #e7cfa0;
+  --color-brass: #87631f;
+
+  --color-botanical: #1e5b41;
+  --color-botanical-hover: #164732;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 4.5rem;
+    background-color: var(--color-alabaster);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    margin: 0;
+    background-color: var(--color-alabaster);
+    color: var(--color-ink);
+    line-height: 1.6;
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-display {
+    font-family: var(--font-serif);
+  }
+
+  a:focus-visible,
+  button:focus-visible,
+  summary:focus-visible,
+  input:focus-visible,
+  textarea:focus-visible {
+    outline: 2px solid var(--color-champagne);
+    outline-offset: 2px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

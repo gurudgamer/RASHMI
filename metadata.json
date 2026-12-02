@@ -1,0 +1,8 @@
+{
+  "name": "Rooh by Rashmi",
+  "description": "Luxury non-alcoholic attars, essential oils, car perfumes, and botanical wellness fragrances by Rooh by Rashmi. Khushboo Jo Dil Chhoo Le.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
